@@ -1,11 +1,11 @@
-Sunday Tech Innovation Archive
+# Sunday Tech Innovation Archive
 
-"Last Commit" (https://img.shields.io/github/last-commit/silverbullet-ai/sunday-tech-innovation-archive/main?cacheSeconds=60)
-"Repository Size" (https://img.shields.io/github/repo-size/silverbullet-ai/sunday-tech-innovation-archive)
-""License" (https://img.shields.io/github/license/silverbullet-ai/sunday-tech-innovation-archive)" (./LICENSE)
-"Stars" (https://img.shields.io/github/stars/silverbullet-ai/sunday-tech-innovation-archive?style=social)
-"Issues" (https://img.shields.io/github/issues/silverbullet-ai/sunday-tech-innovation-archive)
-"Maintained" (https://img.shields.io/badge/Maintained-Yes-green)
+![Last Commit](https://img.shields.io/github/last-commit/silverbullet-ai/sunday-tech-innovation-archive/main?cacheSeconds=60)
+![Repository Size](https://img.shields.io/github/repo-size/silverbullet-ai/sunday-tech-innovation-archive)
+[![License](https://img.shields.io/github/license/silverbullet-ai/sunday-tech-innovation-archive)](./LICENSE)
+![Stars](https://img.shields.io/github/stars/silverbullet-ai/sunday-tech-innovation-archive?style=social)
+![Issues](https://img.shields.io/github/issues/silverbullet-ai/sunday-tech-innovation-archive)
+![Maintained](https://img.shields.io/badge/Maintained-Yes-green)
 
 A personal, chronological archive of technological developments across artificial intelligence, engineering, science, computing, and the global technology industry.
 
@@ -15,7 +15,7 @@ The objective is to build a long-term, signal-focused historical record of techn
 
 ---
 
-Purpose
+## Purpose
 
 - Track significant technological developments over time.
 - Practice signal-over-noise information filtering.
@@ -25,18 +25,19 @@ Purpose
 
 ---
 
-Source
+## Source
 
-- "Techmeme" (https://www.techmeme.com/)
+- [Techmeme](https://www.techmeme.com/)
 
 Techmeme serves as the primary source for identifying and curating weekly technology headlines.
 
 ---
 
-Archive Structure
+## Archive Structure
 
 The archive is organized by year, month, and publication date.
 
+```text
 Sunday Tech Innovation Archive/
 │
 ├── 2026/
@@ -50,10 +51,11 @@ Sunday Tech Innovation Archive/
 │   └── ...
 │
 └── README.md
+```
 
 Each weekly entry contains relevant headlines organized into thematic sections.
 
-Categories
+### Categories
 
 - Major Headlines
 - Artificial Intelligence
@@ -67,31 +69,31 @@ Only categories containing relevant developments are included in a weekly entry.
 
 ---
 
-Archive Navigation
+## Archive Navigation
 
-2026
+### 2026
 
-- "January" (./2026/01-January/)
-- "February" (./2026/02-February/)
-- "March" (./2026/03-March/)
+- [January](./2026/01-January/)
+- [February](./2026/02-February/)
+- [March](./2026/03-March/)
 
 Additional months and years will be added as the archive grows.
 
 ---
 
-Editorial Principles
+## Editorial Principles
 
 Every entry follows a consistent set of principles:
 
-- Headlines only: No summaries, explanations, opinions, or commentary.
-- Signal over noise: Prioritize meaningful developments over routine announcements.
-- Chronological consistency: Maintain a dated record of weekly developments.
-- Relevance: Include only headlines that contribute to the historical record.
-- Minimalism: Keep entries concise, structured, and easy to navigate.
+- **Headlines only:** No summaries, explanations, opinions, or commentary.
+- **Signal over noise:** Prioritize meaningful developments over routine announcements.
+- **Chronological consistency:** Maintain a dated record of weekly developments.
+- **Relevance:** Include only headlines that contribute to the historical record.
+- **Minimalism:** Keep entries concise, structured, and easy to navigate.
 
 ---
 
-Contribution Policy
+## Contribution Policy
 
 This repository is primarily maintained as a personal technology archive.
 
@@ -106,8 +108,8 @@ All contributions should preserve the archive's core principle: a concise, chron
 
 ---
 
-License
+## License
 
-This project is licensed under the "Creative Commons Attribution 4.0 International (CC BY 4.0)" (./LICENSE) License.
+This project is licensed under the [Creative Commons Attribution 4.0 International (CC BY 4.0)](./LICENSE) License.
 
 You are free to share and adapt the material with appropriate attribution and in accordance with the license terms.
