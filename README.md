@@ -1,92 +1,113 @@
-# Sunday Tech Innovation Archive
+Sunday Tech Innovation Archive
 
-![Last Commit](https://img.shields.io/github/last-commit/silverbullet-ai/sunday-tech-innovation-archive/main?cacheSeconds=60)
-![Repo Size](https://img.shields.io/github/repo-size/silverbullet-ai/sunday-tech-innovation-archive)
-[![License](https://img.shields.io/github/license/silverbullet-ai/sunday-tech-innovation-archive)](./LICENSE)
-![Stars](https://img.shields.io/github/stars/silverbullet-ai/sunday-tech-innovation-archive?style=social)
-![Issues](https://img.shields.io/github/issues/silverbullet-ai/sunday-tech-innovation-archive)
-![Maintained](https://img.shields.io/badge/Maintained-Yes-green)
+"Last Commit" (https://img.shields.io/github/last-commit/silverbullet-ai/sunday-tech-innovation-archive/main?cacheSeconds=60)
+"Repository Size" (https://img.shields.io/github/repo-size/silverbullet-ai/sunday-tech-innovation-archive)
+""License" (https://img.shields.io/github/license/silverbullet-ai/sunday-tech-innovation-archive)" (./LICENSE)
+"Stars" (https://img.shields.io/github/stars/silverbullet-ai/sunday-tech-innovation-archive?style=social)
+"Issues" (https://img.shields.io/github/issues/silverbullet-ai/sunday-tech-innovation-archive)
+"Maintained" (https://img.shields.io/badge/Maintained-Yes-green)
 
-A personal weekly archive documenting major and minor technological developments across artificial intelligence, engineering, science, computing, and the global tech industry.
+A personal, chronological archive of technological developments across artificial intelligence, engineering, science, computing, and the global technology industry.
 
-Entries are recorded every Sunday and contain **only headlines** — no explanations, opinions, or commentary.
+New entries are published every Sunday, documenting the week's notable developments through headlines only — without explanations, opinions, or commentary.
 
-The goal is to maintain a **long-term, signal-focused historical log of technological progress**.
-
----
-
-## Source
-
-- Techmeme
+The objective is to build a long-term, signal-focused historical record of technological progress.
 
 ---
 
-## Purpose
+Purpose
 
-- Build long-term awareness of technological progress  
-- Practice **signal-over-noise information filtering**  
-- Maintain a **public, time-indexed archive of innovation**  
-- Create a structured historical record of weekly tech developments  
+- Track significant technological developments over time.
+- Practice signal-over-noise information filtering.
+- Build a structured, public record of weekly innovation.
+- Develop long-term awareness of the technology landscape.
+- Preserve a chronological snapshot of the evolving tech industry.
 
 ---
 
-## Archive Structure
+Source
 
-The archive is organized chronologically:
+- "Techmeme" (https://www.techmeme.com/)
 
+Techmeme serves as the primary source for identifying and curating weekly technology headlines.
 
-```
+---
+
+Archive Structure
+
+The archive is organized by year, month, and publication date.
+
 Sunday Tech Innovation Archive/
 │
 ├── 2026/
-│ ├── 01-January/
-│ │ ├── 2026-01-04.md
-│ │ ├── 2026-01-11.md
-│ │ └── 2026-01-18.md
-│ │
-│ ├── 02-February/
-│ └── 03-March/
-│ └── ...
-```
+│   ├── 01-January/
+│   │   ├── 2026-01-04.md
+│   │   ├── 2026-01-11.md
+│   │   └── 2026-01-18.md
+│   │
+│   ├── 02-February/
+│   ├── 03-March/
+│   └── ...
+│
+└── README.md
 
-Each weekly entry contains structured sections such as:
+Each weekly entry contains relevant headlines organized into thematic sections.
 
-- Major Headlines  
-- Artificial Intelligence  
-- Chips, Hardware & Infrastructure  
-- Funding, M&A & Corporate Moves  
-- Regulation, Security & Geopolitics  
-- Platforms, Software & Media  
-- Markets, Economy & Industry Trends  
+Categories
 
-Only relevant sections appear in each entry.
+- Major Headlines
+- Artificial Intelligence
+- Chips, Hardware & Infrastructure
+- Funding, M&A & Corporate Moves
+- Regulation, Security & Geopolitics
+- Platforms, Software & Media
+- Markets, Economy & Industry Trends
 
----
-
-## Archive Navigation
-
-### 2026
-
-- January  
-- February  
-- March  
+Only categories containing relevant developments are included in a weekly entry.
 
 ---
 
-## Contribution Policy
+Archive Navigation
 
-This repository is primarily maintained as a **personal archive**.
+2026
 
-Pull requests may be accepted for:
+- "January" (./2026/01-January/)
+- "February" (./2026/02-February/)
+- "March" (./2026/03-March/)
 
-- formatting corrections  
-- duplicate headline removal  
-- structural improvements  
+Additional months and years will be added as the archive grows.
 
 ---
 
-## License
+Editorial Principles
 
-This project is licensed under the **Creative Commons Attribution 4.0 International (CC BY 4.0)** License.
+Every entry follows a consistent set of principles:
 
-You are free to share and adapt the material with proper attribution.
+- Headlines only: No summaries, explanations, opinions, or commentary.
+- Signal over noise: Prioritize meaningful developments over routine announcements.
+- Chronological consistency: Maintain a dated record of weekly developments.
+- Relevance: Include only headlines that contribute to the historical record.
+- Minimalism: Keep entries concise, structured, and easy to navigate.
+
+---
+
+Contribution Policy
+
+This repository is primarily maintained as a personal technology archive.
+
+Contributions may be considered for:
+
+- Formatting and typographical corrections
+- Duplicate headline removal
+- Structural and organizational improvements
+- Corrections to archive navigation
+
+All contributions should preserve the archive's core principle: a concise, chronological record of technological developments without commentary.
+
+---
+
+License
+
+This project is licensed under the "Creative Commons Attribution 4.0 International (CC BY 4.0)" (./LICENSE) License.
+
+You are free to share and adapt the material with appropriate attribution and in accordance with the license terms.
