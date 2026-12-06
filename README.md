@@ -9,7 +9,7 @@
 
 A personal, chronological archive of technological developments across artificial intelligence, engineering, science, computing, and the global technology industry.
 
-New entries are published every Sunday, documenting the week's notable developments through headlines only — without explanations, opinions, or commentary.
+New entries are published every Sunday, documenting the week's notable developments through **headlines only** — without explanations, opinions, or commentary.
 
 The objective is to build a long-term, signal-focused historical record of technological progress.
 
@@ -44,12 +44,22 @@ Sunday Tech Innovation Archive/
 │   ├── 01-January/
 │   │   ├── 2026-01-04.md
 │   │   ├── 2026-01-11.md
-│   │   └── 2026-01-18.md
+│   │   ├── 2026-01-18.md
+│   │   └── 2026-01-25.md
 │   │
 │   ├── 02-February/
 │   ├── 03-March/
-│   └── ...
+│   ├── 04-April/
+│   ├── 05-May/
+│   ├── 06-June/
+│   ├── 07-July/
+│   ├── 08-August/
+│   ├── 09-September/
+│   ├── 10-October/
+│   ├── 11-November/
+│   └── 12-December/
 │
+├── LICENSE
 └── README.md
 ```
 
@@ -76,8 +86,17 @@ Only categories containing relevant developments are included in a weekly entry.
 - [January](./2026/01-January/)
 - [February](./2026/02-February/)
 - [March](./2026/03-March/)
+- [April](./2026/04-April/)
+- [May](./2026/05-May/)
+- [June](./2026/06-June/)
+- [July](./2026/07-July/)
+- [August](./2026/08-August/)
+- [September](./2026/09-September/)
+- [October](./2026/10-October/)
+- [November](./2026/11-November/)
+- [December](./2026/12-December/)
 
-Additional months and years will be added as the archive grows.
+Additional years will be added as the archive grows.
 
 ---
 
